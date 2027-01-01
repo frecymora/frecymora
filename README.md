@@ -1,53 +1,55 @@
 
 # Hi, I'm Frida Cecilia Morales 👋
 
-**IT Professional | Endpoint Management | IT Infrastructure**
+**IT Professional | Mobile Device Management | IT Operations**
 
 📍 Veracruz, Mexico
 
-## About me
+## About Me
 
-IT professional with hands-on experience in technical support,
-IT infrastructure, mobile device management (MDM),
-IT asset auditing and Microsoft collaboration tools.
+IT professional with experience in technical support,
+mobile device management (MDM), IT asset management,
+technology audits and Windows environments.
 
-Experienced in technology evaluation, device management,
-technical documentation and proof-of-concept testing.
+My background includes technology evaluation, technical
+documentation, device configuration and Microsoft 365
+collaboration tools.
 
-Currently transitioning toward cloud administration,
-identity management and cloud security.
+My professional interests focus on IT infrastructure,
+endpoint management, cloud administration, identity and
+access management, and cloud security.
 
 ## Technical Experience
 
-### Endpoint & Mobile Device Management
-- MDM solutions evaluation
-- Android device management
+### Mobile Device Management
+- MDM platform evaluation
+- Android device configuration
 - Kiosk mode and device restrictions
 - Application deployment and testing
-- Corporate device inventory
+- Corporate mobile device management
 
 ### IT Infrastructure & Operations
-- Windows environments
+- Windows configuration and troubleshooting
 - Hardware diagnostics
-- Network troubleshooting
+- Network connectivity troubleshooting
 - Remote access configuration
-- IT asset auditing
-- IT asset management with Snipe-IT
+- IT asset auditing and inventory
+- Asset management with Snipe-IT
 
 ### Microsoft Technologies
-- Microsoft 365 (previous administrative experience)
 - Microsoft OneDrive
 - Microsoft SharePoint
+- Microsoft 365 (previous administrative experience)
 - Microsoft Teams
 - Microsoft Lists
 - Power Automate
 
 ### Professional Skills
-- Technology evaluation and comparison
-- Proof-of-concept testing (PoC)
 - Technical documentation
-- Requirements analysis
-- IT inventory management
+- Technology evaluation and comparison
+- Proof-of-concept testing
+- Technical requirements analysis
+- IT procedures and process improvement
 
 ## Technologies & Tools
 
@@ -56,13 +58,15 @@ identity management and cloud security.
 ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=flat-square)
 ![SharePoint](https://img.shields.io/badge/SharePoint-038387?style=flat-square)
 ![OneDrive](https://img.shields.io/badge/OneDrive-0078D4?style=flat-square)
-![Snipe-IT](https://img.shields.io/badge/Snipe--IT-Asset_Management-4CAF50?style=flat-square)
-![MDM](https://img.shields.io/badge/MDM-Endpoint_Management-5267A9?style=flat-square)
+![Snipe-IT](https://img.shields.io/badge/Snipe--IT-4CAF50?style=flat-square)
+![MDM](https://img.shields.io/badge/MDM-5267A9?style=flat-square)
 
-## Learning Roadmap
+## Professional Development
 
+My independent learning roadmap includes:
+
+- Microsoft Azure Fundamentals
 - SharePoint Online Administration
-- Microsoft Azure
 - Microsoft Entra ID
 - Microsoft Intune
 - Identity & Access Management (IAM)
@@ -70,20 +74,14 @@ identity management and cloud security.
 - Linux Administration
 - Cloud Security
 
-## Certification Goals
+## Certification Roadmap
 
 - [ ] AZ-900 — Microsoft Azure Fundamentals
 - [ ] MD-102 — Endpoint Administrator Associate
 
-## Professional Portfolio Roadmap
-
-- Enterprise Mobile Device Management
-- Microsoft 365 & SharePoint Administration
-- Identity and Access Management Lab
-- Secure Azure Infrastructure Lab
-
-## Connect with me
+## Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/frida-cecilia-morales/)
+
 
 
